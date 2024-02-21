@@ -1,2 +1,3 @@
 This level is set on an abandoned space ship floating through space. The spaces are enclosed, looping, and slightly claustrophobic. It is a smaller map designed for two to four players. What I want to achieve visually is the look of an old, malfunctioning space ship, with dim and flickering lights and automatic doors choking your sight lines while alerting you to nearby players. Small, looping paths are sustained both by the automatic doors but also the holes in the wall, created by an unknown creature who may have been on board. The level also features a minor network of catwalks that will allow players to gain advantage on the high ground.
 
+![WIP Map Image](https://ibb.co/R6Txhj8)
