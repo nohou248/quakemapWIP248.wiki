@@ -1,4 +1,5 @@
 There was a brief playtest done with the greybox map. Due to unforeseen issues, I wasn't able to test a multiplayer session, but I did still recieve valuable feedback from 3 players who tested it solo. After they were done I asked them to fill out a form with 5 questions.
+
 ![q1q2](https://github.com/nohou248/quakemapWIP248/assets/129710122/e616d40c-8a1d-4989-8787-1b68dd94c459) 
 
 The first two questions both had an average of four. For the layout of the map, there was some disparity between the players in how they understood navigation in the map. One note was that it was slightly visually confusing due to a lack of textures, but that will be fixed by the end of the process. With the location of the pickups, one player had difficulty keeping the lightning gun fully stocked, though I am considering keeping that for balance between the weapons.
